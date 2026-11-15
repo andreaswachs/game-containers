@@ -56,6 +56,10 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Simply Swords** - Adds Spears, Glaives, Chakrams, Katanas, Greathammers, Greataxes, Rapiers, and many more weapon types with unique abilities
 - **Better Combat** - Spectacular and fun melee combat system inspired by Minecraft Dungeons, with sweep attacks, combo chains, and weapon-specific animations
 
+## Guns
+
+- **Just Enough Guns New** - Vanilla-styled firearms with animated 3D models: pistols, revolvers, rifles, SMGs, shotguns, machine guns, and launchers. Includes ammo and magazine crafting, attachments, gunner mobs, and configurable raids
+
 ## Vehicles
 
 - **Immersive Aircraft** - Fly gyrodyne helicopters, quadrocopters, airships, and biplanes. Craft them and take off straight from your base
@@ -128,7 +132,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 The following library mods are included as required by the addon mods above:
 
-- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac
+- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib
 
 # Client Modpack
 

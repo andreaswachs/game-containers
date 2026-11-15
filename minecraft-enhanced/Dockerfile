@@ -14,6 +14,9 @@ ARG FABRIC_API_MODRINTH_ID=4AkOEqGy
 ARG SIMPLY_SWORDS_MODRINTH_ID=gcFhYOoT
 ARG BETTER_COMBAT_MODRINTH_ID=JJQpBecL
 
+# Guns
+ARG JUST_ENOUGH_GUNS_MODRINTH_ID=ZoJQxl2d
+
 # Vehicles
 ARG IMMERSIVE_AIRCRAFT_MODRINTH_ID=Ib1HyDOQ
 ARG MAN_OF_MANY_PLANES_MODRINTH_ID=7EqMgtjo
@@ -84,6 +87,7 @@ ARG RUNES_MODRINTH_ID=PfNFbP8u
 ARG AZURELIB_ARMOR_MODRINTH_ID=ECrTfeJS
 ARG RESOURCEFUL_LIB_MODRINTH_ID=Hf91FuVF
 ARG ATHENA_MODRINTH_ID=JfyYsWKP
+ARG GECKOLIB_MODRINTH_ID=tmxM7U4W
 
 # Install everything we need
 RUN apk add --no-cache \
@@ -148,6 +152,12 @@ RUN wget -O /home/minecraft/server/mods/simply-swords.jar \
     "https://cdn.modrinth.com/data/bK3Ubu9p/versions/${SIMPLY_SWORDS_MODRINTH_ID}/simplyswords-fabric-1.63.0-1.21.1.jar" && \
     wget -O /home/minecraft/server/mods/better-combat.jar \
     "https://cdn.modrinth.com/data/5sy6g3kz/versions/${BETTER_COMBAT_MODRINTH_ID}/bettercombat-fabric-2.4.0%2B1.21.1.jar"
+
+# Download Gun mods (Just Enough Guns New + GeckoLib animation library)
+RUN wget -O /home/minecraft/server/mods/just-enough-guns.jar \
+    "https://cdn.modrinth.com/data/dxTydNDF/versions/${JUST_ENOUGH_GUNS_MODRINTH_ID}/jegn-1.8.2-hotfix1020%2Bfabric1.21.1.jar" && \
+    wget -O /home/minecraft/server/mods/geckolib.jar \
+    "https://cdn.modrinth.com/data/8BmcQJ2H/versions/${GECKOLIB_MODRINTH_ID}/geckolib-fabric-1.21.1-4.9.3.jar"
 
 # Download Vehicle mods
 RUN wget -O /home/minecraft/server/mods/immersive-aircraft.jar \

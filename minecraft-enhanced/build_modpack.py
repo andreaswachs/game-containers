@@ -39,6 +39,10 @@ MODS = [
     ("5sy6g3kz", VERSIONS["BETTER_COMBAT_MODRINTH_ID"], "bettercombat-fabric-2.4.0+1.21.1.jar",
      "https://cdn.modrinth.com/data/5sy6g3kz/versions/" + VERSIONS["BETTER_COMBAT_MODRINTH_ID"] + "/bettercombat-fabric-2.4.0%2B1.21.1.jar",
      "required", "required"),
+    # Guns
+    ("dxTydNDF", VERSIONS["JUST_ENOUGH_GUNS_MODRINTH_ID"], "jegn-1.8.2-hotfix1020+fabric1.21.1.jar",
+     "https://cdn.modrinth.com/data/dxTydNDF/versions/" + VERSIONS["JUST_ENOUGH_GUNS_MODRINTH_ID"] + "/jegn-1.8.2-hotfix1020%2Bfabric1.21.1.jar",
+     "required", "required"),
     # Vehicles
     ("x3HZvrj6", VERSIONS["IMMERSIVE_AIRCRAFT_MODRINTH_ID"], "immersive_aircraft-1.5.2+1.21.1-fabric.jar",
      "https://cdn.modrinth.com/data/x3HZvrj6/versions/" + VERSIONS["IMMERSIVE_AIRCRAFT_MODRINTH_ID"] + "/immersive_aircraft-1.5.2%2B1.21.1-fabric.jar",
@@ -225,6 +229,9 @@ MODS = [
     ("b1ZV3DIJ", VERSIONS["ATHENA_MODRINTH_ID"], "athena-fabric-1.21.1-4.0.6.jar",
      "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/" + VERSIONS["ATHENA_MODRINTH_ID"] + "/athena-fabric-1.21.1-4.0.6.jar",
      "required", "optional"),
+    ("8BmcQJ2H", VERSIONS["GECKOLIB_MODRINTH_ID"], "geckolib-fabric-1.21.1-4.9.3.jar",
+     "https://cdn.modrinth.com/data/8BmcQJ2H/versions/" + VERSIONS["GECKOLIB_MODRINTH_ID"] + "/geckolib-fabric-1.21.1-4.9.3.jar",
+     "required", "required"),
 ]
 
 files_entry = []
