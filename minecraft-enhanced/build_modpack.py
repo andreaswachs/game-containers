@@ -46,6 +46,9 @@ MODS = [
     ("9qdTHi0q", VERSIONS["MAN_OF_MANY_PLANES_MODRINTH_ID"], "man_of_many_planes-0.2.2+1.21.1-fabric.jar",
      "https://cdn.modrinth.com/data/9qdTHi0q/versions/" + VERSIONS["MAN_OF_MANY_PLANES_MODRINTH_ID"] + "/man_of_many_planes-0.2.2%2B1.21.1-fabric.jar",
      "required", "required"),
+    ("rqIsPf9F", VERSIONS["AUTOMOBILITY_MODRINTH_ID"], "automobility-0.5.0.h+1.21.1-fabric.jar",
+     "https://cdn.modrinth.com/data/rqIsPf9F/versions/" + VERSIONS["AUTOMOBILITY_MODRINTH_ID"] + "/automobility-0.5.0.h%2B1.21.1-fabric.jar",
+     "required", "required"),
     # Magic
     ("XvoWJaA2", VERSIONS["SPELL_ENGINE_MODRINTH_ID"], "spell_engine-fabric-1.9.16+1.21.1.jar",
      "https://cdn.modrinth.com/data/XvoWJaA2/versions/" + VERSIONS["SPELL_ENGINE_MODRINTH_ID"] + "/spell_engine-fabric-1.9.16%2B1.21.1.jar",

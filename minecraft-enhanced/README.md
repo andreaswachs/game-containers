@@ -60,6 +60,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 - **Immersive Aircraft** - Fly gyrodyne helicopters, quadrocopters, airships, and biplanes. Craft them and take off straight from your base
 - **Man of Many Planes** - Adds a whole collection of planes to Immersive Aircraft, from crop dusters to passenger airliners
+- **Automobility** - Build and drive customizable cars: craft frames, engines, and wheels at the Auto Mechanic Table, assemble them with the Automobile Assembler, then drift and honk your way around, with road slopes, dash panels, and a Crowbar for teardown
 
 ## Magic
 

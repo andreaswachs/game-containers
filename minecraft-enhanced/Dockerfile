@@ -17,6 +17,7 @@ ARG BETTER_COMBAT_MODRINTH_ID=JJQpBecL
 # Vehicles
 ARG IMMERSIVE_AIRCRAFT_MODRINTH_ID=Ib1HyDOQ
 ARG MAN_OF_MANY_PLANES_MODRINTH_ID=7EqMgtjo
+ARG AUTOMOBILITY_MODRINTH_ID=vvzu2A6h
 
 # Magic
 ARG SPELL_ENGINE_MODRINTH_ID=AzuZrwDk
@@ -152,7 +153,9 @@ RUN wget -O /home/minecraft/server/mods/simply-swords.jar \
 RUN wget -O /home/minecraft/server/mods/immersive-aircraft.jar \
     "https://cdn.modrinth.com/data/x3HZvrj6/versions/${IMMERSIVE_AIRCRAFT_MODRINTH_ID}/immersive_aircraft-1.5.2%2B1.21.1-fabric.jar" && \
     wget -O /home/minecraft/server/mods/man-of-many-planes.jar \
-    "https://cdn.modrinth.com/data/9qdTHi0q/versions/${MAN_OF_MANY_PLANES_MODRINTH_ID}/man_of_many_planes-0.2.2%2B1.21.1-fabric.jar"
+    "https://cdn.modrinth.com/data/9qdTHi0q/versions/${MAN_OF_MANY_PLANES_MODRINTH_ID}/man_of_many_planes-0.2.2%2B1.21.1-fabric.jar" && \
+    wget -O /home/minecraft/server/mods/automobility.jar \
+    "https://cdn.modrinth.com/data/rqIsPf9F/versions/${AUTOMOBILITY_MODRINTH_ID}/automobility-0.5.0.h%2B1.21.1-fabric.jar"
 
 # Download Magic mods
 RUN wget -O /home/minecraft/server/mods/spell-engine.jar \
