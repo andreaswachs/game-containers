@@ -141,3 +141,5 @@ A prebuilt client modpack is available as `minecraft-enhanced.mrpack`. Import it
 ```bash
 python3 build_modpack.py
 ```
+
+The server image and the client modpack are a matched pair: the image tag must equal the modpack version (`image.yaml`). Clients may only connect to a server of the same version. A server running an older tag lacks mods that the newer pack registers, so its item registry is smaller than the client's; taking such an item (e.g. a gun) deserializes to an unknown item/component and the server disconnects the player with `Failed to decode packet 'serverbound/minecraft:set_creative_mode_slot'`. Bump the deployment's image tag together with `image.yaml`.
