@@ -1,0 +1,57 @@
+name: minecraft-xray Modpack CI
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - minecraft-xray/build_modpack.py
+      - .github/workflows/minecraft-xray-modpack.yml
+
+permissions:
+  contents: read
+
+jobs:
+  publish_modpack:
+    name: Build and publish client modpack
+    runs-on: ubuntu-latest
+    env:
+      MODPACK_CI_ACCESS_KEY: ${{ secrets.MODPACK_CI_ACCESS_KEY }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Load version from build_modpack.py
+        id: version
+        run: echo "version=$(grep -oP '(?<=^VERSION = \")[^\"]+' minecraft-xray/build_modpack.py)" >> $GITHUB_OUTPUT
+
+      - name: Build modpack (.mrpack)
+        run: uv run --no-project python minecraft-xray/build_modpack.py
+
+      - name: Upload .mrpack to SeaweedFS
+        if: ${{ env.MODPACK_CI_ACCESS_KEY != '' }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.MODPACK_CI_ACCESS_KEY }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.MODPACK_CI_SECRET_KEY }}
+          AWS_DEFAULT_REGION: us-east-1
+        run: |
+          VERSION="${{ steps.version.outputs.version }}"
+          # SeaweedFS S3 multipart upload is broken (InternalError on UploadPart);
+          # put-object does a single PUT, avoiding multipart for the .mrpack.
+          aws --endpoint-url https://blob.wachs.software s3api put-object \
+            --bucket modpacks \
+            --key "minecraft-xray/${VERSION}.mrpack" \
+            --body minecraft-xray/minecraft-xray.mrpack \
+            --region us-east-1
+          echo "Published to https://pub.blob.wachs.software/modpacks/minecraft-xray/${VERSION}.mrpack"
+
+      - name: Upload .mrpack artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: minecraft-xray-${{ steps.version.outputs.version }}.mrpack
+          path: minecraft-xray/minecraft-xray.mrpack
+          if-no-files-found: error
+          retention-days: 14
