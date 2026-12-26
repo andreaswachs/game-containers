@@ -18,8 +18,11 @@ ARG BETTER_COMBAT_MODRINTH_ID=JJQpBecL
 ARG JUST_ENOUGH_GUNS_MODRINTH_ID=ZoJQxl2d
 
 # Vehicles
-ARG IMMERSIVE_AIRCRAFT_MODRINTH_ID=Ib1HyDOQ
-ARG MAN_OF_MANY_PLANES_MODRINTH_ID=7EqMgtjo
+ARG IMMERSIVE_AIRCRAFT_MODRINTH_ID=xOnNs6dK
+ARG MAN_OF_MANY_PLANES_MODRINTH_ID=PV6l5z4Y
+ARG PETERWOLFS_PLANES_MODRINTH_ID=AOmADauT
+ARG AVIATOR_DREAMS_RELOADED_MODRINTH_ID=mNCljyaC
+ARG CIVILIAN_AVIATION_MODRINTH_ID=2KiD6uGq
 ARG AUTOMOBILITY_MODRINTH_ID=vvzu2A6h
 
 # Magic
@@ -88,6 +91,7 @@ ARG AZURELIB_ARMOR_MODRINTH_ID=ECrTfeJS
 ARG RESOURCEFUL_LIB_MODRINTH_ID=Hf91FuVF
 ARG ATHENA_MODRINTH_ID=JfyYsWKP
 ARG GECKOLIB_MODRINTH_ID=tmxM7U4W
+ARG SNASSETS_PARTICLES_MODRINTH_ID=LyEE9aSZ
 
 # Install everything we need
 RUN apk add --no-cache \
@@ -145,7 +149,9 @@ RUN wget -O /home/minecraft/server/mods/lithostitched.jar \
     wget -O /home/minecraft/server/mods/resourceful-lib.jar \
     "https://cdn.modrinth.com/data/G1hIVOrD/versions/${RESOURCEFUL_LIB_MODRINTH_ID}/resourcefullib-fabric-1.21-3.0.12.jar" && \
     wget -O /home/minecraft/server/mods/athena.jar \
-    "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/${ATHENA_MODRINTH_ID}/athena-fabric-1.21.1-4.0.6.jar"
+    "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/${ATHENA_MODRINTH_ID}/athena-fabric-1.21.1-4.0.6.jar" && \
+    wget -O /home/minecraft/server/mods/snassets-particles.jar \
+    "https://cdn.modrinth.com/data/3w6lq0GG/versions/${SNASSETS_PARTICLES_MODRINTH_ID}/snassets_particles-1.0.1.jar"
 
 # Download Weapon mods
 RUN wget -O /home/minecraft/server/mods/simply-swords.jar \
@@ -161,9 +167,15 @@ RUN wget -O /home/minecraft/server/mods/just-enough-guns.jar \
 
 # Download Vehicle mods
 RUN wget -O /home/minecraft/server/mods/immersive-aircraft.jar \
-    "https://cdn.modrinth.com/data/x3HZvrj6/versions/${IMMERSIVE_AIRCRAFT_MODRINTH_ID}/immersive_aircraft-1.5.2%2B1.21.1-fabric.jar" && \
+    "https://cdn.modrinth.com/data/x3HZvrj6/versions/${IMMERSIVE_AIRCRAFT_MODRINTH_ID}/immersive_aircraft-fabric-1.7.0%2B1.21.1.jar" && \
     wget -O /home/minecraft/server/mods/man-of-many-planes.jar \
-    "https://cdn.modrinth.com/data/9qdTHi0q/versions/${MAN_OF_MANY_PLANES_MODRINTH_ID}/man_of_many_planes-0.2.2%2B1.21.1-fabric.jar" && \
+    "https://cdn.modrinth.com/data/9qdTHi0q/versions/${MAN_OF_MANY_PLANES_MODRINTH_ID}/man_of_many_planes-0.2.3%2B1.21.1-fabric.jar" && \
+    wget -O /home/minecraft/server/mods/peterwolfs-planes.jar \
+    "https://cdn.modrinth.com/data/McTtzw3T/versions/${PETERWOLFS_PLANES_MODRINTH_ID}/peterwolfs-planes-1.6.0%2B1.21.1.jar" && \
+    wget -O /home/minecraft/server/mods/aviator-dreams-reloaded.jar \
+    "https://cdn.modrinth.com/data/AOYDdieB/versions/${AVIATOR_DREAMS_RELOADED_MODRINTH_ID}/aviator_dreams_reloaded-fabric-1.2.8%2B1.21.1.jar" && \
+    wget -O /home/minecraft/server/mods/civilian-aviation.jar \
+    "https://cdn.modrinth.com/data/j79fE2us/versions/${CIVILIAN_AVIATION_MODRINTH_ID}/civilian_aviation-1.0.3-1.21.1-fabric.jar" && \
     wget -O /home/minecraft/server/mods/automobility.jar \
     "https://cdn.modrinth.com/data/rqIsPf9F/versions/${AUTOMOBILITY_MODRINTH_ID}/automobility-0.5.0.h%2B1.21.1-fabric.jar"
 

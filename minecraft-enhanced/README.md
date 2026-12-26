@@ -62,8 +62,11 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 ## Vehicles
 
-- **Immersive Aircraft** - Fly gyrodyne helicopters, quadrocopters, airships, and biplanes. Craft them and take off straight from your base
+- **Immersive Aircraft** - Fly gyrodyne helicopters, quadrocopters, airships, and biplanes. Craft them and take off straight from your base; the 1.7.0 update brings improved flight and lift handling plus better aircraft controls
 - **Man of Many Planes** - Adds a whole collection of planes to Immersive Aircraft, from crop dusters to passenger airliners
+- **PeterWolf's Planes** - Craft monoplanes, triplanes, large and twin-engine aircraft, seaplanes, helicopters, and a hot-air balloon with realistic flight physics: speed-dependent control surfaces, aerodynamic lift, stalls and gliding, a cockpit HUD, a paraglider, and optional dogfight guns and bombs
+- **Aviator Dreams Reloaded** - Adds real-life airliners and vintage transports: the De Havilland Comet, Douglas DC-1, DC-2, and C-47, the Fokker F.VII, and the Lockheed Super Constellation
+- **Civilian Aviation** - Adds modern real-life civilian aircraft and helicopters, from the Cessna Skyhawk, Piper Comanche, and Eclipse jet to Vulcanair, fighters and bombers, and Ranger and Dragonfly helicopters, with retractable landing gear, animated controls, openable doors, upgrades, and repainting
 - **Automobility** - Build and drive customizable cars: craft frames, engines, and wheels at the Auto Mechanic Table, assemble them with the Automobile Assembler, then drift and honk your way around, with road slopes, dash panels, and a Crowbar for teardown
 
 ## Magic
@@ -132,7 +135,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 The following library mods are included as required by the addon mods above:
 
-- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib
+- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib, SnAssets Library - Particles
 
 # Client Modpack
 
