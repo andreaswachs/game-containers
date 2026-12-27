@@ -17,6 +17,7 @@ SERVER_DIR="/home/minecraft/server"
 
 # Create world directory structure
 mkdir -p "$WORLD_DIR/mods"
+mkdir -p "$WORLD_DIR/logs"
 
 # Copy mods to world directory (always overwrite to ensure image mods are present,
 # even after a crash that left the volume in a bad state)
@@ -53,4 +54,16 @@ fi
 
 # Start the server
 cd "$WORLD_DIR"
-exec su -c "java -Xmx${ALLOCATED_RAM} -jar fabric-server-launcher.jar nogui" minecraft
+
+# G1GC tuning for large heaps; GC log written to the world volume for diagnostics
+JAVA_FLAGS="-Xms${ALLOCATED_RAM} -Xmx${ALLOCATED_RAM} \
+-XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 \
+-XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC \
+-XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M \
+-XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 \
+-XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 \
+-XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 \
+-XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1 \
+-Xlog:gc:file=${WORLD_DIR}/logs/gc.log:time,uptime,level,tags:filecount=5,filesize=10M"
+
+exec su -c "java ${JAVA_FLAGS} -jar fabric-server-launcher.jar nogui" minecraft

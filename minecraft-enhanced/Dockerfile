@@ -68,6 +68,9 @@ ARG LITHIUM_MODRINTH_ID=N08Z8wog
 ARG FERRITECORE_MODRINTH_ID=sOzRw3CG
 ARG KRYPTON_MODRINTH_ID=Acz3ttTp
 ARG MODERNFIX_MODRINTH_ID=NnNX8LBn
+ARG C2ME_MODRINTH_ID=KxcgERSN
+ARG SCALABLELUX_MODRINTH_ID=AodeMVa6
+ARG NOISIUMED_MODRINTH_ID=Hb0LRom6
 
 # Performance (server only)
 ARG LET_ME_DESPAWN_MODRINTH_ID=Wb7jqi55
@@ -256,6 +259,14 @@ RUN wget -O /home/minecraft/server/mods/modernfix.jar \
     "https://cdn.modrinth.com/data/vE2FN5qn/versions/${LET_ME_DESPAWN_MODRINTH_ID}/letmedespawn-1.21.x-fabric-1.5.0.jar" && \
     wget -O /home/minecraft/server/mods/almanac.jar \
     "https://cdn.modrinth.com/data/Gi02250Z/versions/${ALMANAC_MODRINTH_ID}/Almanac-1.21.1-2-fabric-1.5.2.jar"
+
+# Download Performance mods (worldgen/server: C2ME, ScalableLux, Noisiumed)
+RUN wget -O /home/minecraft/server/mods/c2me.jar \
+    "https://cdn.modrinth.com/data/VSNURh3q/versions/${C2ME_MODRINTH_ID}/c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar" && \
+    wget -O /home/minecraft/server/mods/scalablelux.jar \
+    "https://cdn.modrinth.com/data/Ps1zyz6x/versions/${SCALABLELUX_MODRINTH_ID}/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar" && \
+    wget -O /home/minecraft/server/mods/noisiumed.jar \
+    "https://cdn.modrinth.com/data/M8MasaZG/versions/${NOISIUMED_MODRINTH_ID}/noisiumed-3.0.7-fabric-1.21.1.jar"
 
 # Copy the entrypoint script
 COPY start.sh ./
