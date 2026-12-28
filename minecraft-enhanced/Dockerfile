@@ -38,6 +38,12 @@ ARG CHARM_OF_UNDYING_MODRINTH_ID=RX60LMvX
 ARG TRAVELERS_BACKPACK_MODRINTH_ID=5I4utX2T
 ARG IMMERSIVE_ARMORS_MODRINTH_ID=4m0lwLNO
 
+# Endgame Gear
+ARG AVARITIA_MODRINTH_ID=PZMEcm5G
+
+# Items & Gadgets
+ARG INFINITE_ENDERPEARL_MODRINTH_ID=LjvZ01D3
+
 # Quality of Life
 ARG VEINMINER_MODRINTH_ID=XJrQXP5u
 ARG ENCHANTING_INFUSER_MODRINTH_ID=lBRm6Aii
@@ -62,6 +68,9 @@ ARG DANCERIZER_MODRINTH_ID=nZTi8Pqd
 ARG CHIPPED_MODRINTH_ID=6h2mVZcb
 ARG MACAWS_DOORS_MODRINTH_ID=Zsfvgzu6
 ARG MACAWS_BRIDGES_MODRINTH_ID=pl1CA7dW
+
+# Lasers
+ARG LASER_BRIDGES_AND_DOORS_MODRINTH_ID=AoejIp0E
 
 # Performance (server + client)
 ARG LITHIUM_MODRINTH_ID=N08Z8wog
@@ -95,6 +104,7 @@ ARG RESOURCEFUL_LIB_MODRINTH_ID=Hf91FuVF
 ARG ATHENA_MODRINTH_ID=JfyYsWKP
 ARG GECKOLIB_MODRINTH_ID=tmxM7U4W
 ARG SNASSETS_PARTICLES_MODRINTH_ID=LyEE9aSZ
+ARG DEIMOS_MODRINTH_ID=kMayq0Xz
 
 # Install everything we need
 RUN apk add --no-cache \
@@ -110,7 +120,7 @@ RUN addgroup -g 10001 minecraft && \
 WORKDIR /home/minecraft
 
 # Create server directories
-RUN mkdir -p /home/minecraft/server/mods
+RUN mkdir -p /home/minecraft/server/mods /home/minecraft/server/datapacks
 
 # Download Fabric server launcher
 RUN wget -O /home/minecraft/server/fabric-server-launcher.jar \
@@ -204,6 +214,10 @@ RUN wget -O /home/minecraft/server/mods/trinkets.jar \
     wget -O /home/minecraft/server/mods/immersive-armors.jar \
     "https://cdn.modrinth.com/data/eE2Db4YU/versions/${IMMERSIVE_ARMORS_MODRINTH_ID}/immersive_armors-1.7.6%2B1.21.1-fabric.jar"
 
+# Download Endgame Gear mods (AvaritiaNeo)
+RUN wget -O /home/minecraft/server/mods/avaritia.jar \
+    "https://cdn.modrinth.com/data/j5gjLUvf/versions/${AVARITIA_MODRINTH_ID}/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar"
+
 # Download Quality of Life mods
 RUN wget -O /home/minecraft/server/mods/veinminer.jar \
     "https://cdn.modrinth.com/data/OhduvhIc/versions/${VEINMINER_MODRINTH_ID}/veinminer-fabric-2.11.2%2B1.21.1.jar" && \
@@ -244,6 +258,12 @@ RUN wget -O /home/minecraft/server/mods/chipped.jar \
     wget -O /home/minecraft/server/mods/macaws-bridges.jar \
     "https://cdn.modrinth.com/data/GURcjz8O/versions/${MACAWS_BRIDGES_MODRINTH_ID}/mcw-bridges-3.1.2-mc1.21.1fabric.jar"
 
+# Download Laser mods (Laser Bridges & Doors + Deimos dependency)
+RUN wget -O /home/minecraft/server/mods/laser-bridges-and-doors.jar \
+    "https://cdn.modrinth.com/data/wz31BboV/versions/${LASER_BRIDGES_AND_DOORS_MODRINTH_ID}/laserbridges-1.21.1-fabric-7.jar" && \
+    wget -O /home/minecraft/server/mods/deimos.jar \
+    "https://cdn.modrinth.com/data/WQaxNzFg/versions/${DEIMOS_MODRINTH_ID}/deimos-1.21.1-fabric-2.9.jar"
+
 # Download Performance mods (server-side: Lithium, FerriteCore, Krypton)
 RUN wget -O /home/minecraft/server/mods/lithium.jar \
     "https://cdn.modrinth.com/data/gvQqBUqZ/versions/${LITHIUM_MODRINTH_ID}/lithium-fabric-0.15.4%2Bmc1.21.1.jar" && \
@@ -267,6 +287,10 @@ RUN wget -O /home/minecraft/server/mods/c2me.jar \
     "https://cdn.modrinth.com/data/Ps1zyz6x/versions/${SCALABLELUX_MODRINTH_ID}/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar" && \
     wget -O /home/minecraft/server/mods/noisiumed.jar \
     "https://cdn.modrinth.com/data/M8MasaZG/versions/${NOISIUMED_MODRINTH_ID}/noisiumed-3.0.7-fabric-1.21.1.jar"
+
+# Download server-side datapacks (Infinite EnderPearl)
+RUN wget -O /home/minecraft/server/datapacks/infinite-enderpearl.zip \
+    "https://cdn.modrinth.com/data/imuaN4wX/versions/${INFINITE_ENDERPEARL_MODRINTH_ID}/Infinite%20EnderPearl%20DataPack.zip"
 
 # Copy the entrypoint script
 COPY start.sh ./

@@ -23,6 +23,17 @@ mkdir -p "$WORLD_DIR/logs"
 # even after a crash that left the volume in a bad state)
 cp "$SERVER_DIR/mods/"*.jar "$WORLD_DIR/mods/" 2>/dev/null || true
 
+# Copy server-side datapacks into the active world directory
+LEVEL_NAME="world"
+if [ -f "$WORLD_DIR/server.properties" ]; then
+    CONFIGURED_LEVEL_NAME="$(sed -n 's/^level-name=//p' "$WORLD_DIR/server.properties" | head -n 1)"
+    if [ -n "$CONFIGURED_LEVEL_NAME" ]; then
+        LEVEL_NAME="$CONFIGURED_LEVEL_NAME"
+    fi
+fi
+mkdir -p "$WORLD_DIR/$LEVEL_NAME/datapacks"
+cp -f "$SERVER_DIR/datapacks/"*.zip "$WORLD_DIR/$LEVEL_NAME/datapacks/" 2>/dev/null || true
+
 # The fabric launcher's installer re-runs on every start and crashes with
 # FileAlreadyExistsException if a stale non-directory entry (interrupted
 # install / reused volume, e.g. in kubernetes) is in the way

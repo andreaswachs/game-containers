@@ -84,6 +84,14 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Traveler's Backpack** - Unique upgradeable backpacks with customization, fluid tanks, and sleeping bag
 - **Immersive Armors** - A lot of unique and vanilla-faithful armor sets that look cool and provide distinct stats
 
+## Endgame Gear
+
+- **Avaritia (AvaritiaNeo)** - Endgame remaster of Avaritia with the 9x9 Extreme Crafting Table, Neutronium Compressor, Neutron Collector, and Infinity Chest. Adds the rainbow-tinted Infinity Armor set (the Infinity Chestplate grants Creative-style flight in Survival) and overpowered weapons and tools like the Sword of the Cosmos, Longbow of the Heavens, World Breaker, and Nature's Ruin
+
+## Items & Gadgets
+
+- **Infinite EnderPearl** - Server datapack that turns an Ender Pearl into an endless, never-consumed pearl: put an Infinity enchanted book in your offhand and an Ender Pearl in your main hand to convert it
+
 ## Quality of Life
 
 - **VeinMiner** - Mine an entire ore vein or tree with a single block break. Hold the veinmine key (or sneak-mine) to activate
@@ -115,6 +123,10 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Macaw's Doors** - Dozens of new door styles from modern to rustic
 - **Macaw's Bridges** - Build bridges of all types: rope, wood, metal, and more
 
+## Lasers
+
+- **Laser Bridges & Doors** - Craft Laser Source and Laser Fence Source blocks from glass, iron ingots, and an End Crystal, then power them with redstone to project colorable laser bridges, doors, and fences up to 15 blocks long; includes receivers for detecting beams
+
 ## Performance
 
 - **Lithium** - Optimizes game physics, mob AI, and block ticking (server + client)
@@ -138,7 +150,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 The following library mods are included as required by the addon mods above:
 
-- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib, SnAssets Library - Particles
+- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib, SnAssets Library - Particles, Deimos
 
 # Client Modpack
 

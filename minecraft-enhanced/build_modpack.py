@@ -91,6 +91,10 @@ MODS = [
     ("eE2Db4YU", VERSIONS["IMMERSIVE_ARMORS_MODRINTH_ID"], "immersive_armors-1.7.6+1.21.1-fabric.jar",
      "https://cdn.modrinth.com/data/eE2Db4YU/versions/" + VERSIONS["IMMERSIVE_ARMORS_MODRINTH_ID"] + "/immersive_armors-1.7.6%2B1.21.1-fabric.jar",
      "required", "required"),
+    # Endgame Gear
+    ("j5gjLUvf", VERSIONS["AVARITIA_MODRINTH_ID"], "AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
+     "https://cdn.modrinth.com/data/j5gjLUvf/versions/" + VERSIONS["AVARITIA_MODRINTH_ID"] + "/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
+     "required", "required"),
     # Quality of Life
     ("OhduvhIc", VERSIONS["VEINMINER_MODRINTH_ID"], "veinminer-fabric-2.11.2+1.21.1.jar",
      "https://cdn.modrinth.com/data/OhduvhIc/versions/" + VERSIONS["VEINMINER_MODRINTH_ID"] + "/veinminer-fabric-2.11.2%2B1.21.1.jar",
@@ -143,6 +147,10 @@ MODS = [
      "required", "required"),
     ("GURcjz8O", VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"], "mcw-bridges-3.1.2-mc1.21.1fabric.jar",
      "https://cdn.modrinth.com/data/GURcjz8O/versions/" + VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"] + "/mcw-bridges-3.1.2-mc1.21.1fabric.jar",
+     "required", "required"),
+    # Lasers
+    ("wz31BboV", VERSIONS["LASER_BRIDGES_AND_DOORS_MODRINTH_ID"], "laserbridges-1.21.1-fabric-7.jar",
+     "https://cdn.modrinth.com/data/wz31BboV/versions/" + VERSIONS["LASER_BRIDGES_AND_DOORS_MODRINTH_ID"] + "/laserbridges-1.21.1-fabric-7.jar",
      "required", "required"),
     # Performance (server + client)
     ("gvQqBUqZ", VERSIONS["LITHIUM_MODRINTH_ID"], "lithium-fabric-0.15.4+mc1.21.1.jar",
@@ -252,6 +260,9 @@ MODS = [
      "required", "required"),
     ("3w6lq0GG", VERSIONS["SNASSETS_PARTICLES_MODRINTH_ID"], "snassets_particles-1.0.1.jar",
      "https://cdn.modrinth.com/data/3w6lq0GG/versions/" + VERSIONS["SNASSETS_PARTICLES_MODRINTH_ID"] + "/snassets_particles-1.0.1.jar",
+     "required", "required"),
+    ("WQaxNzFg", VERSIONS["DEIMOS_MODRINTH_ID"], "deimos-1.21.1-fabric-2.9.jar",
+     "https://cdn.modrinth.com/data/WQaxNzFg/versions/" + VERSIONS["DEIMOS_MODRINTH_ID"] + "/deimos-1.21.1-fabric-2.9.jar",
      "required", "required"),
 ]
 
