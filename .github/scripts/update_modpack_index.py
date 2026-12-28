@@ -151,13 +151,12 @@ def render_pack(slug: str, versions: list[dict], index: int) -> str:
         )
 
     count = len(versions)
-    count_label = f"{count} build" if count == 1 else f"{count} builds"
+    count_label = f"{count} version" if count == 1 else f"{count} versions"
     return f"""      <article class="pack-card" id="{html.escape(slug, quote=True)}">
         <span class="pack-index" aria-hidden="true">{index:02d}</span>
         <header class="pack-head">
-          <p class="eyebrow">Pack · {count_label}</p>
+          <p class="eyebrow">Modpack · {count_label}</p>
           <h2>{html.escape(name)}</h2>
-          <p class="slug">{html.escape(slug)}/</p>
         </header>
         <ol class="version-list">
 {chr(10).join(rows)}
@@ -185,8 +184,8 @@ def build_index_html(objects: list[dict]) -> str:
         )
     else:
         cards = """      <section class="empty-state">
-        <h2>No packs published yet</h2>
-        <p>Upload a <code>.mrpack</code> to the <code>modpacks</code> bucket and this page will update automatically.</p>
+        <h2>No modpacks published yet</h2>
+        <p>New versions will appear here as soon as they're released.</p>
       </section>"""
 
     return f"""<!DOCTYPE html>
@@ -194,8 +193,8 @@ def build_index_html(objects: list[dict]) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Direct download links for every Minecraft modpack hosted on pub.blob.wachs.software.">
-  <title>Modpack Index · pub.blob.wachs.software</title>
+  <meta name="description" content="Download links for our Minecraft modpacks. Pick a version and import it into the Modrinth App.">
+  <title>Modpack Index · Minecraft Modpacks</title>
   <style>
     :root {{
       --bg: #101512;
@@ -372,13 +371,6 @@ def build_index_html(objects: list[dict]) -> str:
       letter-spacing: -.03em;
     }}
 
-    .slug {{
-      margin: .4rem 0 0;
-      color: rgba(24, 32, 27, .62);
-      font-family: var(--mono);
-      font-size: .78rem;
-    }}
-
     .version-list {{
       margin: 0;
       padding: 0;
@@ -504,18 +496,18 @@ def build_index_html(objects: list[dict]) -> str:
 <body>
   <main class="page">
     <header class="masthead">
-      <p class="stamp">pub.blob.wachs.software / modpacks</p>
+      <p class="stamp">Minecraft Modpacks · Downloads</p>
       <div>
         <h1>Modpack <em>Index</em></h1>
         <ul class="stats">
-          <li><strong>{len(ordered)}</strong> packs</li>
-          <li><strong>{total_versions}</strong> builds</li>
+          <li><strong>{len(ordered)}</strong> modpacks</li>
+          <li><strong>{total_versions}</strong> versions</li>
           <li>updated {html.escape(generated)}</li>
         </ul>
       </div>
       <p class="intro">
-        <strong>Direct from the bucket</strong>
-        Every client modpack we host, newest build first. Grab the full link or copy it straight into the Modrinth launcher.
+        <strong>Pick a version</strong>
+        Every Minecraft modpack we host, newest first. Download the latest version, or copy a full link to share with friends.
       </p>
     </header>
 
@@ -524,8 +516,8 @@ def build_index_html(objects: list[dict]) -> str:
     </section>
 
     <footer class="footer">
-      <span>Generated automatically from the <code>modpacks</code> S3 bucket.</span>
-      <span>Import a <code>.mrpack</code> via Modrinth App → Add instance from file.</span>
+      <span>New versions appear here as they're released.</span>
+      <span>Import a <code>.mrpack</code> in the Modrinth App → Add instance from file.</span>
     </footer>
   </main>
   <script>
