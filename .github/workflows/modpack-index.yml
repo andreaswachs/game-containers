@@ -1,0 +1,46 @@
+name: Modpack Index CI
+
+on:
+  workflow_run:
+    workflows:
+      - minecraft-enhanced Modpack CI
+      - cobblemon-enhanced Modpack CI
+      - dungeons-like Modpack CI
+      - minecraft-xray Modpack CI
+    types:
+      - completed
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/scripts/update_modpack_index.py
+      - .github/workflows/modpack-index.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: modpack-index
+  cancel-in-progress: false
+
+jobs:
+  update_index:
+    name: Regenerate modpack index
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    env:
+      MODPACK_CI_ACCESS_KEY: ${{ secrets.MODPACK_CI_ACCESS_KEY }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.MODPACK_CI_ACCESS_KEY }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.MODPACK_CI_SECRET_KEY }}
+      AWS_DEFAULT_REGION: us-east-1
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Regenerate and upload index.html
+        if: ${{ env.MODPACK_CI_ACCESS_KEY != '' }}
+        run: python3 .github/scripts/update_modpack_index.py
