@@ -123,9 +123,9 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Macaw's Doors** - Dozens of new door styles from modern to rustic
 - **Macaw's Bridges** - Build bridges of all types: rope, wood, metal, and more
 
-## Lasers
+## Lasers & Security
 
-- **Laser Bridges & Doors** - Craft Laser Source and Laser Fence Source blocks from glass, iron ingots, and an End Crystal, then power them with redstone to project colorable laser bridges, doors, and fences up to 15 blocks long; includes receivers for detecting beams
+- **SecurityCraft (Fabric)** - Craft a **Laser Block** (4 stone/cobblestone in the corners, 4 glass panes on the edges, 1 redstone block in the center) and place two within 5 blocks of each other to form a laser fence between them; add modules to make lasers harm intruders, emit redstone, or allow listed players through. Also adds craftable **Electrified Iron Fences**, reinforced blocks/fences/gates, keypads, keycards, retinal scanners, security cameras, turrets, mines, traps, and secret doors
 
 ## Performance
 
@@ -150,7 +150,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 
 The following library mods are included as required by the addon mods above:
 
-- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib, SnAssets Library - Particles, Deimos
+- Architectury API, Fzzy Config, Simply Tooltips, Player Animator, Cloth Config, Cardinal Components API, Balm, Puzzles Lib, Forge Config API Port, Fabric Language Kotlin, Structure Pool API, Runes, AzureLib Armor, Resourceful Lib, Athena, Almanac, GeckoLib, SnAssets Library - Particles
 
 # Client Modpack
 

@@ -69,8 +69,8 @@ ARG CHIPPED_MODRINTH_ID=6h2mVZcb
 ARG MACAWS_DOORS_MODRINTH_ID=Zsfvgzu6
 ARG MACAWS_BRIDGES_MODRINTH_ID=pl1CA7dW
 
-# Lasers
-ARG LASER_BRIDGES_AND_DOORS_MODRINTH_ID=AoejIp0E
+# Lasers & Security
+ARG SECURITYCRAFT_MODRINTH_ID=pCy29z5g
 
 # Performance (server + client)
 ARG LITHIUM_MODRINTH_ID=N08Z8wog
@@ -104,7 +104,6 @@ ARG RESOURCEFUL_LIB_MODRINTH_ID=Hf91FuVF
 ARG ATHENA_MODRINTH_ID=JfyYsWKP
 ARG GECKOLIB_MODRINTH_ID=tmxM7U4W
 ARG SNASSETS_PARTICLES_MODRINTH_ID=LyEE9aSZ
-ARG DEIMOS_MODRINTH_ID=kMayq0Xz
 
 # Install everything we need
 RUN apk add --no-cache \
@@ -258,11 +257,9 @@ RUN wget -O /home/minecraft/server/mods/chipped.jar \
     wget -O /home/minecraft/server/mods/macaws-bridges.jar \
     "https://cdn.modrinth.com/data/GURcjz8O/versions/${MACAWS_BRIDGES_MODRINTH_ID}/mcw-bridges-3.1.2-mc1.21.1fabric.jar"
 
-# Download Laser mods (Laser Bridges & Doors + Deimos dependency)
-RUN wget -O /home/minecraft/server/mods/laser-bridges-and-doors.jar \
-    "https://cdn.modrinth.com/data/wz31BboV/versions/${LASER_BRIDGES_AND_DOORS_MODRINTH_ID}/laserbridges-1.21.1-fabric-7.jar" && \
-    wget -O /home/minecraft/server/mods/deimos.jar \
-    "https://cdn.modrinth.com/data/WQaxNzFg/versions/${DEIMOS_MODRINTH_ID}/deimos-1.21.1-fabric-2.9.jar"
+# Download Laser & Security mods (SecurityCraft: laser blocks/fences, electrified fences, turrets, traps, cameras)
+RUN wget -O /home/minecraft/server/mods/securitycraft.jar \
+    "https://cdn.modrinth.com/data/KC5M5yQh/versions/${SECURITYCRAFT_MODRINTH_ID}/%5B1.21.1%5D%20SecurityCraft-fabric-V0.8.jar"
 
 # Download Performance mods (server-side: Lithium, FerriteCore, Krypton)
 RUN wget -O /home/minecraft/server/mods/lithium.jar \

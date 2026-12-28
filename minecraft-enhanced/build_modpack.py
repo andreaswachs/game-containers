@@ -148,9 +148,9 @@ MODS = [
     ("GURcjz8O", VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"], "mcw-bridges-3.1.2-mc1.21.1fabric.jar",
      "https://cdn.modrinth.com/data/GURcjz8O/versions/" + VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"] + "/mcw-bridges-3.1.2-mc1.21.1fabric.jar",
      "required", "required"),
-    # Lasers
-    ("wz31BboV", VERSIONS["LASER_BRIDGES_AND_DOORS_MODRINTH_ID"], "laserbridges-1.21.1-fabric-7.jar",
-     "https://cdn.modrinth.com/data/wz31BboV/versions/" + VERSIONS["LASER_BRIDGES_AND_DOORS_MODRINTH_ID"] + "/laserbridges-1.21.1-fabric-7.jar",
+    # Lasers & Security
+    ("KC5M5yQh", VERSIONS["SECURITYCRAFT_MODRINTH_ID"], "SecurityCraft-fabric-V0.8.jar",
+     "https://cdn.modrinth.com/data/KC5M5yQh/versions/" + VERSIONS["SECURITYCRAFT_MODRINTH_ID"] + "/%5B1.21.1%5D%20SecurityCraft-fabric-V0.8.jar",
      "required", "required"),
     # Performance (server + client)
     ("gvQqBUqZ", VERSIONS["LITHIUM_MODRINTH_ID"], "lithium-fabric-0.15.4+mc1.21.1.jar",
@@ -260,9 +260,6 @@ MODS = [
      "required", "required"),
     ("3w6lq0GG", VERSIONS["SNASSETS_PARTICLES_MODRINTH_ID"], "snassets_particles-1.0.1.jar",
      "https://cdn.modrinth.com/data/3w6lq0GG/versions/" + VERSIONS["SNASSETS_PARTICLES_MODRINTH_ID"] + "/snassets_particles-1.0.1.jar",
-     "required", "required"),
-    ("WQaxNzFg", VERSIONS["DEIMOS_MODRINTH_ID"], "deimos-1.21.1-fabric-2.9.jar",
-     "https://cdn.modrinth.com/data/WQaxNzFg/versions/" + VERSIONS["DEIMOS_MODRINTH_ID"] + "/deimos-1.21.1-fabric-2.9.jar",
      "required", "required"),
 ]
 
