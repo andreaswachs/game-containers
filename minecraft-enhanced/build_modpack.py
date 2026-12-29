@@ -62,6 +62,9 @@ MODS = [
     ("rqIsPf9F", VERSIONS["AUTOMOBILITY_MODRINTH_ID"], "automobility-0.5.0.h+1.21.1-fabric.jar",
      "https://cdn.modrinth.com/data/rqIsPf9F/versions/" + VERSIONS["AUTOMOBILITY_MODRINTH_ID"] + "/automobility-0.5.0.h%2B1.21.1-fabric.jar",
      "required", "required"),
+    ("scouted444/motorworks", VERSIONS["MOTORWORKS_VERSION"], "motorworks-" + VERSIONS["MOTORWORKS_VERSION"] + "+mc1.21.1.jar",
+     "https://github.com/Scouted444/motorworks/releases/download/v" + VERSIONS["MOTORWORKS_VERSION"] + "/motorworks-" + VERSIONS["MOTORWORKS_VERSION"] + "%2Bmc1.21.1.jar",
+     "required", "required"),
     # Magic
     ("XvoWJaA2", VERSIONS["SPELL_ENGINE_MODRINTH_ID"], "spell_engine-fabric-1.9.16+1.21.1.jar",
      "https://cdn.modrinth.com/data/XvoWJaA2/versions/" + VERSIONS["SPELL_ENGINE_MODRINTH_ID"] + "/spell_engine-fabric-1.9.16%2B1.21.1.jar",
@@ -105,6 +108,9 @@ MODS = [
     ("OZBR5JT5", VERSIONS["EASY_ANVILS_MODRINTH_ID"], "EasyAnvils-v21.1.0-1.21.1-Fabric.jar",
      "https://cdn.modrinth.com/data/OZBR5JT5/versions/" + VERSIONS["EASY_ANVILS_MODRINTH_ID"] + "/EasyAnvils-v21.1.0-1.21.1-Fabric.jar",
      "required", "required"),
+    ("tL7ebxr2", VERSIONS["SUPER_ENCHANTS_MODRINTH_ID"], "super-enchants-1.5.6.jar",
+     "https://cdn.modrinth.com/data/tL7ebxr2/versions/" + VERSIONS["SUPER_ENCHANTS_MODRINTH_ID"] + "/super-enchants-1.5.6.jar",
+     "unsupported", "required"),
     # World & Adventure
     ("8oi3bsk5", VERSIONS["TERRALITH_MODRINTH_ID"], "Terralith_1.21.x_v2.6.2.jar",
      "https://cdn.modrinth.com/data/8oi3bsk5/versions/" + VERSIONS["TERRALITH_MODRINTH_ID"] + "/Terralith_1.21.x_v2.6.2.jar",

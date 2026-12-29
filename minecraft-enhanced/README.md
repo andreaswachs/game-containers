@@ -68,6 +68,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Aviator Dreams Reloaded** - Adds real-life airliners and vintage transports: the De Havilland Comet, Douglas DC-1, DC-2, and C-47, the Fokker F.VII, and the Lockheed Super Constellation
 - **Civilian Aviation** - Adds modern real-life civilian aircraft and helicopters, from the Cessna Skyhawk, Piper Comanche, and Eclipse jet to Vulcanair, fighters and bombers, and Ranger and Dragonfly helicopters, with retractable landing gear, animated controls, openable doors, upgrades, and repainting
 - **Automobility** - Build and drive customizable cars: craft frames, engines, and wheels at the Auto Mechanic Table, assemble them with the Automobile Assembler, then drift and honk your way around, with road slopes, dash panels, and a Crowbar for teardown
+- **Motorworks** - Drivable cars for regular driving and policing: sedans, hatchbacks, sports cars, SUVs, pickups, taxis, vans, off-roaders, supercars, and a Police Car with switchable light bar and siren, plus hundreds of showroom cars, paint and upgrades, damage and repairs, fuel, roads, traffic lights, gas stations, and garages
 
 ## Magic
 
@@ -97,6 +98,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **VeinMiner** - Mine an entire ore vein or tree with a single block break. Hold the veinmine key (or sneak-mine) to activate
 - **Enchanting Infuser** - Choose your enchantments at fair prices without the randomness of the enchanting table
 - **Easy Anvils** - Overhauled anvils with stored enchantment items, fairer costs, and no more frustrating repair penalties
+- **Super Enchants** - Combine enchanted books by throwing two onto an anvil: matching enchantments at the same level upgrade to the next level, nearly all vanilla enchantments can exceed their vanilla caps (Sharpness up to 255, Protection up to 20, Unbreaking up to 255, and more), conflicting enchantments can be combined, and a book thrown with an item applies its enchantments without XP cost. Configure per-enchantment max levels in-game with `/function superenchants:config` (server-side only; no client install needed)
 
 ## World & Adventure
 

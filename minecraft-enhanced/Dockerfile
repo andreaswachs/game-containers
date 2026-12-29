@@ -24,6 +24,7 @@ ARG PETERWOLFS_PLANES_MODRINTH_ID=AOmADauT
 ARG AVIATOR_DREAMS_RELOADED_MODRINTH_ID=mNCljyaC
 ARG CIVILIAN_AVIATION_MODRINTH_ID=2KiD6uGq
 ARG AUTOMOBILITY_MODRINTH_ID=vvzu2A6h
+ARG MOTORWORKS_VERSION=2.0.1
 
 # Magic
 ARG SPELL_ENGINE_MODRINTH_ID=AzuZrwDk
@@ -48,6 +49,7 @@ ARG INFINITE_ENDERPEARL_MODRINTH_ID=LjvZ01D3
 ARG VEINMINER_MODRINTH_ID=XJrQXP5u
 ARG ENCHANTING_INFUSER_MODRINTH_ID=lBRm6Aii
 ARG EASY_ANVILS_MODRINTH_ID=znaWBlgU
+ARG SUPER_ENCHANTS_MODRINTH_ID=ldiJiVtD
 
 # World & Adventure
 ARG TERRALITH_MODRINTH_ID=eWDLFabb
@@ -189,7 +191,9 @@ RUN wget -O /home/minecraft/server/mods/immersive-aircraft.jar \
     wget -O /home/minecraft/server/mods/civilian-aviation.jar \
     "https://cdn.modrinth.com/data/j79fE2us/versions/${CIVILIAN_AVIATION_MODRINTH_ID}/civilian_aviation-1.0.3-1.21.1-fabric.jar" && \
     wget -O /home/minecraft/server/mods/automobility.jar \
-    "https://cdn.modrinth.com/data/rqIsPf9F/versions/${AUTOMOBILITY_MODRINTH_ID}/automobility-0.5.0.h%2B1.21.1-fabric.jar"
+    "https://cdn.modrinth.com/data/rqIsPf9F/versions/${AUTOMOBILITY_MODRINTH_ID}/automobility-0.5.0.h%2B1.21.1-fabric.jar" && \
+    wget -O /home/minecraft/server/mods/motorworks.jar \
+    "https://github.com/Scouted444/motorworks/releases/download/v${MOTORWORKS_VERSION}/motorworks-${MOTORWORKS_VERSION}%2Bmc1.21.1.jar"
 
 # Download Magic mods
 RUN wget -O /home/minecraft/server/mods/spell-engine.jar \
@@ -223,7 +227,9 @@ RUN wget -O /home/minecraft/server/mods/veinminer.jar \
     wget -O /home/minecraft/server/mods/enchanting-infuser.jar \
     "https://cdn.modrinth.com/data/ePv85y52/versions/${ENCHANTING_INFUSER_MODRINTH_ID}/EnchantingInfuser-v21.1.4-1.21.1-Fabric.jar" && \
     wget -O /home/minecraft/server/mods/easy-anvils.jar \
-    "https://cdn.modrinth.com/data/OZBR5JT5/versions/${EASY_ANVILS_MODRINTH_ID}/EasyAnvils-v21.1.0-1.21.1-Fabric.jar"
+    "https://cdn.modrinth.com/data/OZBR5JT5/versions/${EASY_ANVILS_MODRINTH_ID}/EasyAnvils-v21.1.0-1.21.1-Fabric.jar" && \
+    wget -O /home/minecraft/server/mods/super-enchants.jar \
+    "https://cdn.modrinth.com/data/tL7ebxr2/versions/${SUPER_ENCHANTS_MODRINTH_ID}/super-enchants-1.5.6.jar"
 
 # Download World & Adventure mods
 RUN wget -O /home/minecraft/server/mods/terralith.jar \
