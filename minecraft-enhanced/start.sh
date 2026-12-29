@@ -19,8 +19,10 @@ SERVER_DIR="/home/minecraft/server"
 mkdir -p "$WORLD_DIR/mods"
 mkdir -p "$WORLD_DIR/logs"
 
-# Copy mods to world directory (always overwrite to ensure image mods are present,
-# even after a crash that left the volume in a bad state)
+# Replace the volume's mods with the image's exact set: stale jars from an older
+# image (e.g. Laser Bridges removed in 1.7.0) would otherwise stay loaded and
+# register blocks/items the matching client modpack does not know
+rm -f "$WORLD_DIR/mods/"*.jar
 cp "$SERVER_DIR/mods/"*.jar "$WORLD_DIR/mods/" 2>/dev/null || true
 
 # Copy server-side datapacks into the active world directory
@@ -32,6 +34,7 @@ if [ -f "$WORLD_DIR/server.properties" ]; then
     fi
 fi
 mkdir -p "$WORLD_DIR/$LEVEL_NAME/datapacks"
+rm -f "$WORLD_DIR/$LEVEL_NAME/datapacks/"*.zip
 cp -f "$SERVER_DIR/datapacks/"*.zip "$WORLD_DIR/$LEVEL_NAME/datapacks/" 2>/dev/null || true
 
 # The fabric launcher's installer re-runs on every start and crashes with

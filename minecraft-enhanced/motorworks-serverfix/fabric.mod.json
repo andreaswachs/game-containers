@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "motorworks-serverfix",
+  "version": "1.0.0",
+  "name": "Motorworks Dedicated Server Fix",
+  "description": "Registers Motorworks' clientbound payload types during dedicated server init.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "io.github.andreaswachs.motorworksfix.MotorworksServerFix"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": ">=1.21 <1.21.2",
+    "fabric-api": "*",
+    "motorworks": "*"
+  }
+}

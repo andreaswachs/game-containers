@@ -1,3 +1,15 @@
+# Build the server-only fix mod for Motorworks 2.0.1 (see motorworks-serverfix/)
+FROM alpine:3 AS serverfix
+ARG FABRIC_LOADER_VERSION=0.19.3
+RUN apk add --no-cache openjdk21-jdk
+WORKDIR /build
+COPY motorworks-serverfix/ ./
+RUN wget -qO fabric-loader.jar \
+        "https://maven.fabricmc.net/net/fabricmc/fabric-loader/${FABRIC_LOADER_VERSION}/fabric-loader-${FABRIC_LOADER_VERSION}.jar" && \
+    mkdir -p classes && \
+    javac --release 21 -cp fabric-loader.jar -d classes MotorworksServerFix.java && \
+    jar cf motorworks-serverfix.jar -C classes . -C . fabric.mod.json
+
 # Use Alpine because it's more secure, more performant and more size friendly
 FROM alpine:3
 
@@ -266,6 +278,9 @@ RUN wget -O /home/minecraft/server/mods/chipped.jar \
 # Download Laser & Security mods (SecurityCraft: laser blocks/fences, electrified fences, turrets, traps, cameras)
 RUN wget -O /home/minecraft/server/mods/securitycraft.jar \
     "https://cdn.modrinth.com/data/KC5M5yQh/versions/${SECURITYCRAFT_MODRINTH_ID}/%5B1.21.1%5D%20SecurityCraft-fabric-V0.8.jar"
+
+# Server-only workaround for Motorworks 2.0.1 never registering its clientbound payload types
+COPY --from=serverfix /build/motorworks-serverfix.jar /home/minecraft/server/mods/motorworks-serverfix.jar
 
 # Download Performance mods (server-side: Lithium, FerriteCore, Krypton)
 RUN wget -O /home/minecraft/server/mods/lithium.jar \
