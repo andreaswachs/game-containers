@@ -51,6 +51,7 @@ ARG CHARM_OF_UNDYING_MODRINTH_ID=RX60LMvX
 ARG TRAVELERS_BACKPACK_MODRINTH_ID=5I4utX2T
 ARG IMMERSIVE_ARMORS_MODRINTH_ID=4m0lwLNO
 ARG FBI_SWAT_ARMORS_MODRINTH_ID=YImanQe3
+ARG GRAPPLEMOD_MODRINTH_ID=hm3WM0ZM
 
 # Endgame Gear
 ARG AVARITIA_MODRINTH_ID=PZMEcm5G
@@ -230,7 +231,9 @@ RUN wget -O /home/minecraft/server/mods/trinkets.jar \
     wget -O /home/minecraft/server/mods/immersive-armors.jar \
     "https://cdn.modrinth.com/data/eE2Db4YU/versions/${IMMERSIVE_ARMORS_MODRINTH_ID}/immersive_armors-1.7.6%2B1.21.1-fabric.jar" && \
     wget -O /home/minecraft/server/mods/fbi-swat-armors.jar \
-    "https://cdn.modrinth.com/data/8TP2HioV/versions/${FBI_SWAT_ARMORS_MODRINTH_ID}/fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar"
+    "https://cdn.modrinth.com/data/8TP2HioV/versions/${FBI_SWAT_ARMORS_MODRINTH_ID}/fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar" && \
+    wget -O /home/minecraft/server/mods/grappling-hook-mod.jar \
+    "https://cdn.modrinth.com/data/hGWjTxOA/versions/${GRAPPLEMOD_MODRINTH_ID}/grapplemod-fabric-1.21.1-1.21.1-v13.jar"
 
 # Download Endgame Gear mods (AvaritiaNeo)
 RUN wget -O /home/minecraft/server/mods/avaritia.jar \

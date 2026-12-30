@@ -85,6 +85,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Traveler's Backpack** - Unique upgradeable backpacks with customization, fluid tanks, and sleeping bag
 - **Immersive Armors** - A lot of unique and vanilla-faithful armor sets that look cool and provide distinct stats
 - **FBI And SWAT Armors** - Craftable FBI and SWAT armor sets: bulletproof vests, helmets, trousers, FBI jacket, sunglasses, and shoes; recipes unlock in the recipe book once the ingredients are obtained
+- **Grappling Hook Mod** - Grappling hooks (motorized, rocket, dual, ender staff, magnetic) plus a craftable Grappling Hook Modifier block for customizing hooks, and Long Fall / Wallrunning Boots with Wall Running, Double Jump, and Sliding enchantments; hook keys are under Controls → Grappling Hook Mod
 
 ## Endgame Gear
 

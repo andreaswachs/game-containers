@@ -97,6 +97,9 @@ MODS = [
     ("8TP2HioV", VERSIONS["FBI_SWAT_ARMORS_MODRINTH_ID"], "fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar",
      "https://cdn.modrinth.com/data/8TP2HioV/versions/" + VERSIONS["FBI_SWAT_ARMORS_MODRINTH_ID"] + "/fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar",
      "required", "required"),
+    ("hGWjTxOA", VERSIONS["GRAPPLEMOD_MODRINTH_ID"], "grapplemod-fabric-1.21.1-1.21.1-v13.jar",
+     "https://cdn.modrinth.com/data/hGWjTxOA/versions/" + VERSIONS["GRAPPLEMOD_MODRINTH_ID"] + "/grapplemod-fabric-1.21.1-1.21.1-v13.jar",
+     "required", "required"),
     # Endgame Gear
     ("j5gjLUvf", VERSIONS["AVARITIA_MODRINTH_ID"], "AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
      "https://cdn.modrinth.com/data/j5gjLUvf/versions/" + VERSIONS["AVARITIA_MODRINTH_ID"] + "/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
