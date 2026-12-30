@@ -50,6 +50,7 @@ ARG ELYTRA_SLOT_MODRINTH_ID=jxx2pc4h
 ARG CHARM_OF_UNDYING_MODRINTH_ID=RX60LMvX
 ARG TRAVELERS_BACKPACK_MODRINTH_ID=5I4utX2T
 ARG IMMERSIVE_ARMORS_MODRINTH_ID=4m0lwLNO
+ARG FBI_SWAT_ARMORS_MODRINTH_ID=YImanQe3
 
 # Endgame Gear
 ARG AVARITIA_MODRINTH_ID=PZMEcm5G
@@ -227,7 +228,9 @@ RUN wget -O /home/minecraft/server/mods/trinkets.jar \
     wget -O /home/minecraft/server/mods/travelers-backpack.jar \
     "https://cdn.modrinth.com/data/rlloIFEV/versions/${TRAVELERS_BACKPACK_MODRINTH_ID}/travelersbackpack-fabric-1.21.1-10.1.38.jar" && \
     wget -O /home/minecraft/server/mods/immersive-armors.jar \
-    "https://cdn.modrinth.com/data/eE2Db4YU/versions/${IMMERSIVE_ARMORS_MODRINTH_ID}/immersive_armors-1.7.6%2B1.21.1-fabric.jar"
+    "https://cdn.modrinth.com/data/eE2Db4YU/versions/${IMMERSIVE_ARMORS_MODRINTH_ID}/immersive_armors-1.7.6%2B1.21.1-fabric.jar" && \
+    wget -O /home/minecraft/server/mods/fbi-swat-armors.jar \
+    "https://cdn.modrinth.com/data/8TP2HioV/versions/${FBI_SWAT_ARMORS_MODRINTH_ID}/fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar"
 
 # Download Endgame Gear mods (AvaritiaNeo)
 RUN wget -O /home/minecraft/server/mods/avaritia.jar \
@@ -309,6 +312,9 @@ RUN wget -O /home/minecraft/server/mods/c2me.jar \
 # Download server-side datapacks (Infinite EnderPearl)
 RUN wget -O /home/minecraft/server/datapacks/infinite-enderpearl.zip \
     "https://cdn.modrinth.com/data/imuaN4wX/versions/${INFINITE_ENDERPEARL_MODRINTH_ID}/Infinite%20EnderPearl%20DataPack.zip"
+
+# Copy FBI/SWAT recipe-fix datapack
+COPY datapacks/fbi-swat-recipe-fix.zip /home/minecraft/server/datapacks/
 
 # Copy the entrypoint script
 COPY start.sh ./

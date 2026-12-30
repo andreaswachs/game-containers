@@ -94,6 +94,9 @@ MODS = [
     ("eE2Db4YU", VERSIONS["IMMERSIVE_ARMORS_MODRINTH_ID"], "immersive_armors-1.7.6+1.21.1-fabric.jar",
      "https://cdn.modrinth.com/data/eE2Db4YU/versions/" + VERSIONS["IMMERSIVE_ARMORS_MODRINTH_ID"] + "/immersive_armors-1.7.6%2B1.21.1-fabric.jar",
      "required", "required"),
+    ("8TP2HioV", VERSIONS["FBI_SWAT_ARMORS_MODRINTH_ID"], "fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar",
+     "https://cdn.modrinth.com/data/8TP2HioV/versions/" + VERSIONS["FBI_SWAT_ARMORS_MODRINTH_ID"] + "/fbi_swat_armors-1.21.1-1.0.5-fabric-quilt.jar",
+     "required", "required"),
     # Endgame Gear
     ("j5gjLUvf", VERSIONS["AVARITIA_MODRINTH_ID"], "AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
      "https://cdn.modrinth.com/data/j5gjLUvf/versions/" + VERSIONS["AVARITIA_MODRINTH_ID"] + "/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar",
@@ -154,6 +157,9 @@ MODS = [
     ("GURcjz8O", VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"], "mcw-bridges-3.1.2-mc1.21.1fabric.jar",
      "https://cdn.modrinth.com/data/GURcjz8O/versions/" + VERSIONS["MACAWS_BRIDGES_MODRINTH_ID"] + "/mcw-bridges-3.1.2-mc1.21.1fabric.jar",
      "required", "required"),
+    ("pa8th8fX", VERSIONS["BUILDPRINT_MODRINTH_ID"], "buildprint-fabric-0.5.0+1.21.1.jar",
+     "https://cdn.modrinth.com/data/pa8th8fX/versions/" + VERSIONS["BUILDPRINT_MODRINTH_ID"] + "/buildprint-fabric-0.5.0%2B1.21.1.jar",
+     "required", "unsupported"),
     # Lasers & Security
     ("KC5M5yQh", VERSIONS["SECURITYCRAFT_MODRINTH_ID"], "SecurityCraft-fabric-V0.8.jar",
      "https://cdn.modrinth.com/data/KC5M5yQh/versions/" + VERSIONS["SECURITYCRAFT_MODRINTH_ID"] + "/%5B1.21.1%5D%20SecurityCraft-fabric-V0.8.jar",

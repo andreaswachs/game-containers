@@ -84,6 +84,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Charm of Undying** - Place a Totem of Undying in an accessory slot for auto-revive without holding it
 - **Traveler's Backpack** - Unique upgradeable backpacks with customization, fluid tanks, and sleeping bag
 - **Immersive Armors** - A lot of unique and vanilla-faithful armor sets that look cool and provide distinct stats
+- **FBI And SWAT Armors** - Craftable FBI and SWAT armor sets: bulletproof vests, helmets, trousers, FBI jacket, sunglasses, and shoes; recipes unlock in the recipe book once the ingredients are obtained
 
 ## Endgame Gear
 
@@ -124,6 +125,7 @@ This server is a vanilla Minecraft Fabric server packed with popular mods focuse
 - **Chipped** - Hundreds of new block variants for building: bricks, wood, glass, and more with unique textures
 - **Macaw's Doors** - Dozens of new door styles from modern to rustic
 - **Macaw's Bridges** - Build bridges of all types: rope, wood, metal, and more
+- **BuildPrint** (client-only, no server install) - Press B for the menu and G for the editor; load prefabricated structures (`.litematic`, `.schem`, `.nbt`, Axiom `.bp`) or browse the in-game marketplace as a colored ghost, move/rotate/auto-align/fit them, see missing blocks and the material list; use easy place or the built-in printer, and paste a whole build in creative with undo
 
 ## Lasers & Security
 
